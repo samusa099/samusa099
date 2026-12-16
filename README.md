@@ -51,6 +51,17 @@ Currently pursuing **ABP's PGD in HRM** while simultaneously building expertise 
 - **Talent Acquisition (YSSE):** 2+ years driving talent acquisition strategies, recruitment pipelines, and onboardings.
 - **Operations Optimization:** Led process improvements and workflows across the end-to-end recruitment cycle.
 
+### **Featured GitHub Repositories**
+All datasets in these projects are synthetic.
+- [mokhles-hr-analytics](https://github.com/samusa099/mokhles-hr-analytics): Bangladesh HR analytics portfolio with 13 CSV datasets, 13 Excel workbooks, dashboards and a Python EDA notebook.
+- [hossain-group-hr-turnover-analytics-bd](https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd): HR turnover analytics using Excel, Power BI, Python and Looker Studio.
+- [hcc-analytics-bd](https://github.com/samusa099/hcc-analytics-bd): HR compensation, benefits and compliance analytics with Excel, Power BI, Looker Studio, Python and SQLite.
+- [sabia-hrbp](https://github.com/samusa099/sabia-hrbp): HRBP and data analytics case for a manufacturing business recovery, using Excel, Power BI, Python and SQL.
+- [bd-hr-analytics](https://github.com/samusa099/bd-hr-analytics): HRBP and people-analytics transformation case for a fictional export manufacturer.
+- [bd-patient-journey-analytics](https://github.com/samusa099/bd-patient-journey-analytics): Healthcare operations analytics for hospital patient flow, billing and HR operations.
+- [Bangladesh-MPO-School-College-Salary-Tax-Toolkit](https://github.com/samusa099/Bangladesh-MPO-School-College-Salary-Tax-Toolkit): Excel toolkit for MPO school and college payroll, salary statements and tax estimation.
+- [power-bi-assessment-forecast](https://github.com/samusa099/power-bi-assessment-forecast): Power BI sales analysis and forecasting dashboard.
+
 ### **Data & Analytics Projects**
 - 📊 **Internet Speed Test Analytics Dashboard (Power BI):** ISP performance tracking and latency analysis.
 - 📈 **HR Communication Portal Dashboard (Google Sheets):** Session tracking and user portal usage analytics.
